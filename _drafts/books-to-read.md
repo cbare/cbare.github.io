@@ -84,3 +84,7 @@ Adrian Tchaikovsky
 The Hydrogen Sonata
 Iain Banks
 
+
+"The Architecture of Complexity"
+paper by Herbert A. Simon.
+

@@ -14,7 +14,10 @@ The Shine is a hyper-capitalist dystopia which felt very familiar, very MAGA Ame
 
 One discrepency detracted a little. A supernova is an event beyond human control so there's not the same culpabilty. The inconvenient fact is that we, consumers and citizens, are complicit in the degradation of our Earthly environment. We are accountable not just our handling or mishandling climate change but for causing it.
 
-The longer this book sits in my head, the more I keep revising my opinion upward. She's making a deep point. In the long long run, what is "good" becomes almost mathematical, but distant, bloodless, alien, and abstract from the mammalian concerns of human beings. ...something we can maybe glimpse intellectually, while remaining viscerally trapped in our animal lust, rage, and fear. Maw, the central character, becomes disconnected from the primal therefore is no longer quite human and can't figure out exactly what he has become. The question then is between an expansive universal good on a time scale of millennia or the individual connections and partialities that give life meaning. Can we have one without giving up the other?
+The longer this book sits in my head, the more I keep revising my opinion upward. She's making a deep point. In the long long run, what is "good" becomes almost mathematical, but distant, bloodless, alien, and abstract from the mammalian concerns of human beings. ...something we can maybe glimpse intellectually, while remaining viscerally trapped in our animal lust, rage, and fear. Maw, the central character, becomes disconnected from the primal therefore is no longer quite human and can't figure out exactly what he has become. The question then is between an expansive universal good on a time scale of millennia or the individual connections and partialities that give life meaning. Can we have one without giving up the other? The book argues for a synthesis:
+
+> No life is special and all of them are. No love matters more than any other, no story is more important, nothing matters more, nothing matters less so choose, choose, we choose every day, to be more than just ourselves.
+
 
 In the long run, the arc of history bends toward the light, but slowly. In the meantime, you've got to be at home in the dark.
 

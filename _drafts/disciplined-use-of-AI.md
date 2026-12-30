@@ -62,3 +62,11 @@ A lot more thought needs to go into disciplined use of AI, a thought-out process
 [1001]: https://arxiv.org/abs/2601.20245
 [1002]: https://www.anthropic.com/research/AI-assistance-coding-skills
 [1003]: https://www.youtube.com/watch?v=zuJyJP517Uw
+
+
+https://nooneshappy.com/article/appearing-productive-in-the-workplace/
+
+https://miraos.org/blog/2026/05/02/talking-to-transformers
+
+https://christophermeiklejohn.com/ai/agents/mas-series/2026/04/24/mas-series-01-the-landscape.html
+

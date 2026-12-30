@@ -26,12 +26,28 @@ Processes and engineering dominated by the eccentricities of 1 or 2 individuals.
 - direct interaction with other ICs and especially with end-users
 
 
+
+Conway’s law states that the design of a system will mirror the structure of the organization that built it.
+
+That's why good culture is a prerequisite for building a good system.
+
+- Do people know what they are responsible for? Are priorities clear? Do people understand why they are building something?
+- Can they make decisions without unnecessary approvals?
+- Do teams trust each other?
+- Do they feel safe challenging leadership? Can people disagree constructively?
+- Do we reward outcomes?
+- Do we learn from failures, or do we look for someone to blame?
+
+
 Technology leadership: Make things better. That's the job.
 https://twitter.com/marcprecipice/status/1479731951162380288
 
 
 Questions to ask when interviewing your future managers
 https://twitter.com/lilykonings/status/1484598087494496258
+
+
+Invisible man theory of leadership.
 
 
 
@@ -87,3 +103,8 @@ https://hackernoon.com/subtle-culture-problems-that-often-go-unnoticed
 
 
 https://augustl.com/blog/2019/best_bug_predictor_is_organizational_complexity/
+
+
+Good Culture is the Biggest Productivity Hack
+
+https://newsletter.eng-leadership.com/p/good-culture-is-the-biggest-productivity

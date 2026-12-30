@@ -2,10 +2,13 @@
 layout: post
 title:  "Toolbox"
 date:   2022-10-02 21:15:00 +1300
-categories: programming software-engineering
+category: programming
+tags: python software-engineering
 ---
 
 ![Tools by midjourney]({{ "/images/tools.png" | absolute_url }})
+
+A snapshot of my personal dev toolbox.
 
 ## Python
 
@@ -20,6 +23,8 @@ categories: programming software-engineering
 
 ## Data science
 
+### Python
+
 - [Jupyter][10]
 - [numpy][13]
 - [pandas][11]
@@ -28,6 +33,12 @@ categories: programming software-engineering
 - [PyTorch][15]
 - [Keras][16]
 - [pyarrow][17]
+
+### R
+
+- [R][61]
+- [Tidyverse][62]
+- [data.table][63]
 
 ## Source control
 
@@ -52,12 +63,6 @@ categories: programming software-engineering
 - [TypeScript][21]
 - [React][22]
 - [MUI][23] (formerly Material UI)
-
-## R
-
-- [R][61]
-- [Tidyverse][62]
-- [data.table][63]
 
 
 [1]: https://docs.python.org/3/

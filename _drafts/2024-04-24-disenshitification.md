@@ -29,3 +29,30 @@ Fredrik Lundh wrote effbot.org.
 
 [1101]: https://stratechery.com/
 [1102]: https://www.ribbonfarm.com/
+
+
+
+I wrote this post again here:
+
+Is there anything good left on the internet? Why does the internet suck now?
+
+The whole internet has reduced to about 5 sites and through the process of enshitification those sites seek to maximally exploit users. They leverage our lazy and addictive tendencies against us, encouraging the opposite of flourishing.
+
+So, what's left? What sites are swimming against the tide? The strategy of “Flood the zone with shit” has succeeded, but where are the few islands of high ground left?
+
+Wikipedia
+The Marginalian
+Youtube
+Substack
+
+
+The Death of the Creator Middle Class by Burk
+
+Subscription model is part of the problem
+
+
+
+[2]: https://www.themarginalian.org/
+[1003]: https://www.vox.com/policy-and-politics/2020/1/16/20991816/impeachment-trial-trump-bannon-misinformation
+[1004]: https://letters.byburk.net/p/the-death-of-the-creator-middle-class
+

@@ -186,3 +186,12 @@ Sarah E Hickman PhD,
 Prof Fiona J Gilbert PhD, 
 Stefan Bunk MSc, 
 Christian Leibig PhD
+
+
+Things seen on mammogram
+https://www.breastcancerfoundation.org.nz/breast-awareness/benign-breast-conditions/things-seen-on-mammogram
+
+
+Open-Source Dataset for the RSNA Screening Mammography Cancer Detection Challenge
+Trivedi et al 2026
+https://pubs.rsna.org/doi/10.1148/ryai.250375
